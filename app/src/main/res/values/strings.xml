@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SwimTeam Manager</string>
+    <string name="title_activity_main">SwimTeam Manager</string>
+    <string name="package_name">com.swimteam.manager</string>
+    <string name="custom_url_scheme">com.swimteam.manager</string>
+</resources>
